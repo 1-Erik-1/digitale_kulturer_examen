@@ -97,7 +97,7 @@ The section order is set by the exam text; word budgets and source suggestions a
 **Dataset:** the 20 most popular TikToks on @mercedesamgf1 (organisation account, ~10 million followers), taken from the profile's «Populære» tab on 26.11.2026. Listed as T1–T20 with date, short description, likes and link in `Sections/00_TikTok_references.tex`; the analysis refers to videos by these numbers. 13 videos are from the Hamilton years (to 2024), 7 from 2025–2026 (Russell and Antonelli).
 
 **Research question**
-> Hvordan bruker Mercedes-AMG F1 memer, lyd og fanreferanser for å skape fellesskap rundt laget, og hvilken rolle spiller TikToks lyd- og anbefalingsfunksjoner i dette?
+> Hvordan bruker Mercedes-AMG F1 memer, lyd og fanreferanser for å skape fellesskap og nærhet rundt laget, og hvilken rolle spiller TikToks lyd- og anbefalingsfunksjoner i dette?
 
 **Sub-questions**
 1. Hvilke lyder går igjen, og hvordan fungerer de som maler andre kan bruke?
