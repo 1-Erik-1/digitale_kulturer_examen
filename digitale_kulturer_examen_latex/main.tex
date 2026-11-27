@@ -1,0 +1,41 @@
+% Author - Jon Arnt Kårstad, NTNU IMT
+\documentclass{article}
+
+% Importing document settings from our file "packages.sty"
+\usepackage{packages}
+
+% Beginning of document
+\begin{document}
+
+% Inserting title page
+\import{./Sections/}{00_Title}
+
+% Defining front matter settings (Norsk: innstillinger for forord m.m.)
+\frontmatter
+
+% Inserting table of contents
+% \tableofcontents
+
+% Inserting list of figures & list of tables
+% \listoffigures
+% \listoftables
+
+% Insert glossary
+% \import{./Sections/}{00_Glossary}
+% \printglossary[title=Glossary, toctitle=Acronyms, type=\acronymtype]
+
+% Defining main matter settings (Norsk: innstillinger for hoveddelen av teksten)
+\mainmatter
+\linespread{1.5}
+
+% Data overview (Oversikt over datagrunnlag) and essay text
+\import{./Sections/}{00_TikTok_references}
+\import{./Sections/}{01_Text}
+
+% Printing bibliography
+\newpage
+\printbibliography[heading = bibintoc, title = Litteraturliste]    % 'bibintoc' inserts our bibliography into the table of contents
+    
+
+% End of document
+\end{document}
