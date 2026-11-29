@@ -1,5 +1,5 @@
 % Author - Jon Arnt Kårstad, NTNU IMT
-\documentclass{article}
+\documentclass[11pt]{article}   % 11 pt body text (exam requirement)
 
 % Importing document settings from our file "packages.sty"
 \usepackage{packages}
@@ -14,7 +14,7 @@
 \frontmatter
 
 % Inserting table of contents
-% \tableofcontents
+\tableofcontents
 
 % Inserting list of figures & list of tables
 % \listoffigures
@@ -24,12 +24,16 @@
 % \import{./Sections/}{00_Glossary}
 % \printglossary[title=Glossary, toctitle=Acronyms, type=\acronymtype]
 
+% Datakilder
+\newpage
+\import{./Sections/}{00_TikTok_references}
+
 % Defining main matter settings (Norsk: innstillinger for hoveddelen av teksten)
 \mainmatter
 \linespread{1.5}
 
 % Data overview (Oversikt over datagrunnlag) and essay text
-\import{./Sections/}{00_TikTok_references}
+\newpage
 \import{./Sections/}{01_Text}
 
 % Printing bibliography

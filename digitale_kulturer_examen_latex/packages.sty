@@ -89,7 +89,7 @@
 \usepackage{xurl}       % Allow long urls (e.g. TikTok links) to break anywhere
 \usepackage{booktabs}   % Clean table rules: \toprule, \midrule, \bottomrule
 \usepackage{tabularx}   % Tables with a stretchable X column
-\urlstyle{sf}           % Set url-style as "sans-serif". Other options are e.g. "same" or "rm"
+\urlstyle{same}         % URLs in the body font (Times). "sf" needs a Helvetica font MiKTeX lacks here
 \newcommand{\HRule}{\rule{\linewidth}{0.5mm}}   % Ruler
 
 % --- Language ---
@@ -124,7 +124,11 @@
 
 
 % --- Page setup ---
-\usepackage[a4paper, total={150mm, 245mm,footskip = 14mm}]{geometry}
+% Exam requirements: Times New Roman or Calibri 11 pt, 2.5 cm margins, 1.5 line spacing (set in main.tex)
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}  % Times for text (loaded after the math packages)
+\usepackage{newtxmath}  % Matching Times for math
+\usepackage[a4paper, margin=2.5cm, footskip=14mm]{geometry}
 \setlength{\parindent}{0em}
 \setlength{\parskip}{0.8em}
 
