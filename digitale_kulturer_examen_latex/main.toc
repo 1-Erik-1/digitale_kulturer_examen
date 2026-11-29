@@ -1,0 +1,13 @@
+\babel@toc {norsk}{}\relax 
+\contentsline {section}{Oversikt over datagrunnlag}{ii}{section*.2}%
+\contentsline {section}{\numberline {1}Innledning}{1}{section.1}%
+\contentsline {section}{\numberline {2}Faglig bakteppe}{1}{section.2}%
+\contentsline {section}{\numberline {3}Lånte lyder og trendformater}{2}{section.3}%
+\contentsline {section}{\numberline {4}Førerne som karakterer}{4}{section.4}%
+\contentsline {section}{\numberline {5}Felles minner og avskjeder}{5}{section.5}%
+\contentsline {section}{\numberline {6}Drøfting}{6}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Likheter og forskjeller på tvers av undertemaene}{6}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Teknologiens rolle}{6}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Oppsummering}{7}{section.7}%
+\contentsline {section}{Refleksjon over bruk av KI}{8}{section*.8}%
+\contentsline {section}{Litteraturliste}{9}{section*.9}%

@@ -36,6 +36,14 @@
             maxcitenames = 2,   % Number of authors in cite before replaced with 'Author#1 et al.'
             ]{biblatex}
 \addbibresource{references.bib}     % Adding our file containing the references
+% Songs (@audio) and films (@movie), APA-like: song titles in «» and film titles in
+% italics, each followed by [Sang]/[Film]; the director's role «(regi)» comes from
+% authortype. No other entry uses authortype, so the global settings only affect these.
+\DeclareFieldFormat[audio]{title}{\mkbibquote{#1}\addspace\mkbibbrackets{Sang}}
+\DeclareFieldFormat[movie]{title}{\mkbibemph{#1}\addspace\mkbibbrackets{Film}}
+\DeclareFieldFormat[video]{title}{\mkbibemph{#1}\addspace\mkbibbrackets{TV-serie}}
+\DeclareFieldFormat{authortype}{\mkbibparens{#1}}
+\DeclareDelimFormat{authortypedelim}{\addspace}
 % \addbibresource{reference_2.bib} is possible if we want to add several reference files
 
 \usepackage{caption}        % Enables controlling the look and feel of captions, see package documentation
@@ -129,6 +137,7 @@
 \usepackage{newtxtext}  % Times for text (loaded after the math packages)
 \usepackage{newtxmath}  % Matching Times for math
 \usepackage[a4paper, margin=2.5cm, footskip=14mm]{geometry}
+\usepackage{setspace}   % 1.5 line spacing (exam requirement), switched on with \onehalfspacing in main.tex
 \setlength{\parindent}{0em}
 \setlength{\parskip}{0.8em}
 

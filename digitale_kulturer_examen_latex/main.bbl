@@ -1,0 +1,1042 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{ask_soraa2021}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1af38d83a74cc28acbc01d630236c20f}{%
+           family={Ask},
+           familyi={A\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ad55ed77569eab5ab06da12e23f8052}{%
+           family={Søraa},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Fagbokforlaget}%
+      }
+      \strng{namehash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{fullhash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{fullhashraw}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{bibnamehash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{authorbibnamehash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{authornamehash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{authorfullhash}{c58e4c3964b9887a9284beeb58b31b30}
+      \strng{authorfullhashraw}{c58e4c3964b9887a9284beeb58b31b30}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{subtitle}{Samfunnsendring, brukerperspektiv og kritisk tenkning}
+      \field{title}{Digitalisering}
+      \field{year}{2021}
+    \endentry
+    \entry{blackstock2022}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=37466b2552dd70217a8e80f1b77e0387}{%
+           family={Blackstock},
+           familyi={B\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Jalopnik}%
+      }
+      \strng{namehash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{fullhash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{fullhashraw}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{bibnamehash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{authorbibnamehash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{authornamehash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{authorfullhash}{37466b2552dd70217a8e80f1b77e0387}
+      \strng{authorfullhashraw}{37466b2552dd70217a8e80f1b77e0387}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{2}
+      \field{month}{5}
+      \field{title}{The Years-Long Marketing Push That Finally Led To Formula One: Drive To Survive}
+      \field{urlday}{29}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://jalopnik.com/the-years-long-marketing-push-that-finally-led-to-formu-1848861871
+      \endverb
+      \verb{url}
+      \verb https://jalopnik.com/the-years-long-marketing-push-that-finally-led-to-formu-1848861871
+      \endverb
+    \endentry
+    \entry{darvin2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c5ed8493843cc882386174cde4340041}{%
+           family={Darvin},
+           familyi={D\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c5ed8493843cc882386174cde4340041}
+      \strng{fullhash}{c5ed8493843cc882386174cde4340041}
+      \strng{fullhashraw}{c5ed8493843cc882386174cde4340041}
+      \strng{bibnamehash}{c5ed8493843cc882386174cde4340041}
+      \strng{authorbibnamehash}{c5ed8493843cc882386174cde4340041}
+      \strng{authornamehash}{c5ed8493843cc882386174cde4340041}
+      \strng{authorfullhash}{c5ed8493843cc882386174cde4340041}
+      \strng{authorfullhashraw}{c5ed8493843cc882386174cde4340041}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{100591}
+      \field{journaltitle}{Discourse, Context \& Media}
+      \field{title}{Design, resistance and the performance of identity on TikTok}
+      \field{volume}{46}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.1016/j.dcm.2022.100591
+      \endverb
+    \endentry
+    \entry{earthwindfire1978}{audio}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e037be34df838cfd31044b68aa7d3236}{%
+           family={{Earth, Wind \& Fire}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {ARC; Columbia}%
+      }
+      \strng{namehash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{fullhash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{fullhashraw}{e037be34df838cfd31044b68aa7d3236}
+      \strng{bibnamehash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{authorbibnamehash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{authornamehash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{authorfullhash}{e037be34df838cfd31044b68aa7d3236}
+      \strng{authorfullhashraw}{e037be34df838cfd31044b68aa7d3236}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{På \mkbibemph{The Best of Earth, Wind \& Fire, Vol.~1}}
+      \field{title}{September}
+      \field{year}{1978}
+      \field{dateera}{ce}
+    \endentry
+    \entry{espada2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6938114ecde6bb6f1e3c4b23043408a0}{%
+           family={Espada},
+           familyi={E\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {TIME}%
+      }
+      \strng{namehash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{fullhash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{fullhashraw}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{bibnamehash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{authorbibnamehash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{authornamehash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{authorfullhash}{6938114ecde6bb6f1e3c4b23043408a0}
+      \strng{authorfullhashraw}{6938114ecde6bb6f1e3c4b23043408a0}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{29}
+      \field{month}{3}
+      \field{title}{How ByteDance Is Expanding Its Reach Beyond TikTok With CapCut---One of the Most Popular Apps in America}
+      \field{urlday}{29}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://time.com/6266975/capcut-bytedance-tiktok-popular/
+      \endverb
+      \verb{url}
+      \verb https://time.com/6266975/capcut-bytedance-tiktok-popular/
+      \endverb
+    \endentry
+    \entry{feldkamp2021}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e51578893987b0b2edb277732b0dff24}{%
+           family={Feldkamp},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=ca108b62b5b936c68375925d20dc2f62}{%
+           family={Hovestadt},
+           familyi={H\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=495bb5e559a4d531aca3e2aa7389fc9e}{%
+           family={Recker},
+           familyi={R\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=90c669c081f411f39a94794438445f0e}{%
+           family={Richter},
+           familyi={R\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=a42bb6c3b960881af9b9d7a04e8fd0a2}{%
+           family={Werder},
+           familyi={W\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e51578893987b0b2edb277732b0dff24}
+      \strng{fullhash}{e51578893987b0b2edb277732b0dff24}
+      \strng{fullhashraw}{e51578893987b0b2edb277732b0dff24}
+      \strng{bibnamehash}{e51578893987b0b2edb277732b0dff24}
+      \strng{authorbibnamehash}{e51578893987b0b2edb277732b0dff24}
+      \strng{authornamehash}{e51578893987b0b2edb277732b0dff24}
+      \strng{authorfullhash}{e51578893987b0b2edb277732b0dff24}
+      \strng{authorfullhashraw}{e51578893987b0b2edb277732b0dff24}
+      \strng{editorbibnamehash}{c653fbecd3cbe89f4479c76f7e0e0181}
+      \strng{editornamehash}{c653fbecd3cbe89f4479c76f7e0e0181}
+      \strng{editorfullhash}{ace959a893817fcfd3bff85a625fd860}
+      \strng{editorfullhashraw}{ace959a893817fcfd3bff85a625fd860}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{Digital Innovation, Transformation, and Entrepreneurship During Pandemic Outbreaks}
+      \field{booktitle}{Digital Responses to Covid-19}
+      \field{series}{SpringerBriefs in Information Systems}
+      \field{title}{The Rise of TikTok: The Evolution of a Social Media Platform During COVID-19}
+      \field{year}{2021}
+      \field{pages}{73\bibrangedash 85}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/978-3-030-66611-8_6
+      \endverb
+    \endentry
+    \entry{formula1_russell2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5df6ac71e119d30b437e6554ceb48b5d}{%
+           family={{Formula 1}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{bibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorbibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authornamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{7}
+      \field{month}{9}
+      \field{title}{Mercedes announce George Russell will partner Lewis Hamilton in 2022}
+      \field{urlday}{29}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.formula1.com/en/latest/article/mercedes-announce-george-russell-will-partner-lewis-hamilton-in-2022.jtndbCmN3CR8Lm9s54e4T
+      \endverb
+      \verb{url}
+      \verb https://www.formula1.com/en/latest/article/mercedes-announce-george-russell-will-partner-lewis-hamilton-in-2022.jtndbCmN3CR8Lm9s54e4T
+      \endverb
+    \endentry
+    \entry{formula1_antonelli2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5df6ac71e119d30b437e6554ceb48b5d}{%
+           family={{Formula 1}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{bibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorbibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authornamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \field{extraname}{2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{31}
+      \field{month}{8}
+      \field{title}{Antonelli confirmed as Hamilton's replacement with Mercedes looking ahead to `next chapter'}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.formula1.com/en/latest/article/breaking-kimi-antonelli-confirmed-as-lewis-hamiltons-replacement-with.2TeU01Qm9BjQUlBjl9jBTm
+      \endverb
+      \verb{url}
+      \verb https://www.formula1.com/en/latest/article/breaking-kimi-antonelli-confirmed-as-lewis-hamiltons-replacement-with.2TeU01Qm9BjQUlBjl9jBTm
+      \endverb
+    \endentry
+    \entry{formula1_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5df6ac71e119d30b437e6554ceb48b5d}{%
+           family={{Formula 1}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{fullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{bibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorbibnamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authornamehash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhash}{5df6ac71e119d30b437e6554ceb48b5d}
+      \strng{authorfullhashraw}{5df6ac71e119d30b437e6554ceb48b5d}
+      \field{extraname}{3}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{19}
+      \field{month}{12}
+      \field{title}{Formula 1's record-breaking 2025 season in numbers}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.formula1.com/en/latest/article/formula-1s-record-breaking-2025-season-in-numbers.irq7aR8PcyAw7ysO72vJn
+      \endverb
+      \verb{url}
+      \verb https://www.formula1.com/en/latest/article/formula-1s-record-breaking-2025-season-in-numbers.irq7aR8PcyAw7ysO72vJn
+      \endverb
+    \endentry
+    \entry{gayrees2019}{video}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0d139a6dec83a754d54bf0517042a762}{%
+           family={Gay-Rees},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f1c6bdd236c015235f774640f3cdc755}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Box to Box Films; Netflix}%
+      }
+      \strng{namehash}{916860db55a219bc09598625746a7cd5}
+      \strng{fullhash}{916860db55a219bc09598625746a7cd5}
+      \strng{fullhashraw}{916860db55a219bc09598625746a7cd5}
+      \strng{bibnamehash}{916860db55a219bc09598625746a7cd5}
+      \strng{authorbibnamehash}{916860db55a219bc09598625746a7cd5}
+      \strng{authornamehash}{916860db55a219bc09598625746a7cd5}
+      \strng{authorfullhash}{916860db55a219bc09598625746a7cd5}
+      \strng{authorfullhashraw}{916860db55a219bc09598625746a7cd5}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{authortype}{utøvende produsenter}
+      \field{endyear}{}
+      \field{title}{Formula 1: Drive to Survive}
+      \field{year}{2019}
+      \true{enddateunknown}
+      \field{dateera}{ce}
+    \endentry
+    \entry{grandinetti2023}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=55e8ee38b73757f568019779a7c17fec}{%
+           family={Grandinetti},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{fullhash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{fullhashraw}{55e8ee38b73757f568019779a7c17fec}
+      \strng{bibnamehash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{authorbibnamehash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{authornamehash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{authorfullhash}{55e8ee38b73757f568019779a7c17fec}
+      \strng{authorfullhashraw}{55e8ee38b73757f568019779a7c17fec}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AI \& SOCIETY}
+      \field{number}{4}
+      \field{title}{Examining embedded apparatuses of AI in Facebook and TikTok}
+      \field{volume}{38}
+      \field{year}{2023}
+      \field{pages}{1273\bibrangedash 1286}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1007/s00146-021-01270-5
+      \endverb
+    \endentry
+    \entry{hawes2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4a5e73df9af1861f2d18f5a78f2795b}{%
+           family={Hawes},
+           familyi={H\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {CNBC}%
+      }
+      \strng{namehash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{fullhash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{fullhashraw}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{bibnamehash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{authorbibnamehash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{authornamehash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{authorfullhash}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \strng{authorfullhashraw}{e4a5e73df9af1861f2d18f5a78f2795b}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{30}
+      \field{month}{4}
+      \field{title}{F1's fanbase is shifting --- and the `Netflix effect' is only part of that}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.cnbc.com/2024/04/30/f1s-fanbase-is-shifting-and-the-netflix-effect-is-only-part-of-that.html
+      \endverb
+      \verb{url}
+      \verb https://www.cnbc.com/2024/04/30/f1s-fanbase-is-shifting-and-the-netflix-effect-is-only-part-of-that.html
+      \endverb
+    \endentry
+    \entry{hicks2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d643cecefb8209cea2f90eb80a7b46f2}{%
+           family={Hicks},
+           familyi={H\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Motorsport.com}%
+      }
+      \strng{namehash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{fullhash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{fullhashraw}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{bibnamehash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{authorbibnamehash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{authornamehash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{authorfullhash}{d643cecefb8209cea2f90eb80a7b46f2}
+      \strng{authorfullhashraw}{d643cecefb8209cea2f90eb80a7b46f2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{3}
+      \field{month}{10}
+      \field{title}{The Secret Society of Formula 1's Social Media Admins}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.motorsport.com/f1/news/the-secret-society-of-formula-1s-social-media-admins/10653565/
+      \endverb
+      \verb{url}
+      \verb https://www.motorsport.com/f1/news/the-secret-society-of-formula-1s-social-media-admins/10653565/
+      \endverb
+    \endentry
+    \entry{lewis2022}{audio}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=74dfec5428cf9547781fc615ccb22c38}{%
+           family={Lewis},
+           familyi={L\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Island Records Australia; Universal Music Australia}%
+      }
+      \strng{namehash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{fullhash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{fullhashraw}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{bibnamehash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{authorbibnamehash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{authornamehash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{authorfullhash}{74dfec5428cf9547781fc615ccb22c38}
+      \strng{authorfullhashraw}{74dfec5428cf9547781fc615ccb22c38}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{På \mkbibemph{The Hardest Love}}
+      \field{title}{How Do I Say Goodbye}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
+    \entry{lischka2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b41888f0e129c78f9f750fabb1db3c7d}{%
+           family={Lischka},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {auto motor und sport}%
+      }
+      \strng{namehash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{fullhash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{fullhashraw}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{bibnamehash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{authorbibnamehash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{authornamehash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{authorfullhash}{b41888f0e129c78f9f750fabb1db3c7d}
+      \strng{authorfullhashraw}{b41888f0e129c78f9f750fabb1db3c7d}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{19}
+      \field{month}{12}
+      \field{title}{Formel 1 flutet TikTok-Kanäle: Die Zahlen der Saison 2025 bestätigen Boom}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.auto-motor-und-sport.de/formel-1/tik-tok-flut-neue-fans-zahlen-2025/
+      \endverb
+      \verb{url}
+      \verb https://www.auto-motor-und-sport.de/formel-1/tik-tok-flut-neue-fans-zahlen-2025/
+      \endverb
+    \endentry
+    \entry{maddox2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=26f2ad2fec8a39de7f5aad6f6b4812fc}{%
+           family={Maddox},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af589a6ea781bb7c8ec3a7f7e48506f5}{%
+           family={Gill},
+           familyi={G\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26f963c84affd853983153b9da48850b}
+      \strng{fullhash}{26f963c84affd853983153b9da48850b}
+      \strng{fullhashraw}{26f963c84affd853983153b9da48850b}
+      \strng{bibnamehash}{26f963c84affd853983153b9da48850b}
+      \strng{authorbibnamehash}{26f963c84affd853983153b9da48850b}
+      \strng{authornamehash}{26f963c84affd853983153b9da48850b}
+      \strng{authorfullhash}{26f963c84affd853983153b9da48850b}
+      \strng{authorfullhashraw}{26f963c84affd853983153b9da48850b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{20563051231213565}
+      \field{journaltitle}{Social Media + Society}
+      \field{number}{4}
+      \field{title}{Assembling ``Sides'' of TikTok: Examining Community, Culture, and Interface through a BookTok Case Study}
+      \field{volume}{9}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.1177/20563051231213565
+      \endverb
+    \endentry
+    \entry{noble2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eade0eae62175bc31aaec4eb0c47ae1e}{%
+           family={Noble},
+           familyi={N\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Autosport}%
+      }
+      \strng{namehash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{fullhash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{fullhashraw}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{bibnamehash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{authorbibnamehash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{authornamehash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{authorfullhash}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \strng{authorfullhashraw}{eade0eae62175bc31aaec4eb0c47ae1e}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{4}
+      \field{month}{6}
+      \field{title}{Liberty got `very lucky' to buy F1 from Ecclestone to exploit untapped potential}
+      \field{urlday}{29}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.autosport.com/f1/news/liberty-got-very-lucky-to-buy-f1-from-ecclestone-to-exploit-untapped-potential/10619294/
+      \endverb
+      \verb{url}
+      \verb https://www.autosport.com/f1/news/liberty-got-very-lucky-to-buy-f1-from-ecclestone-to-exploit-untapped-potential/10619294/
+      \endverb
+    \endentry
+    \entry{novak2020}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a603cfa7233726b81b5fc7014e96561}{%
+           family={Novak},
+           familyi={N\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{fullhash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{fullhashraw}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{bibnamehash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{authorbibnamehash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{authornamehash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{authorfullhash}{9a603cfa7233726b81b5fc7014e96561}
+      \strng{authorfullhashraw}{9a603cfa7233726b81b5fc7014e96561}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The rise of TikTok and understanding its parent company, ByteDance}
+      \field{urlday}{1}
+      \field{urlmonth}{7}
+      \field{urlyear}{2020}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://turner.substack.com/p/the-rise-of-tiktok-and-understanding
+      \endverb
+      \verb{url}
+      \verb https://turner.substack.com/p/the-rise-of-tiktok-and-understanding
+      \endverb
+    \endentry
+    \entry{persichetti2018}{movie}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=126e9e5b9776e7d2225cb3535832c89c}{%
+           family={Persichetti},
+           familyi={P\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d32ee706a5b72d8944f69c8c2f5021ca}{%
+           family={Ramsey},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c86300f39aefc288e3a54da568f09968}{%
+           family={Rothman},
+           familyi={R\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Sony Pictures Animation; Columbia Pictures}%
+      }
+      \strng{namehash}{bce784a42aa3f035293ffd3ef779b54b}
+      \strng{fullhash}{6c84c5901c198333b80148552063c37b}
+      \strng{fullhashraw}{6c84c5901c198333b80148552063c37b}
+      \strng{bibnamehash}{6c84c5901c198333b80148552063c37b}
+      \strng{authorbibnamehash}{6c84c5901c198333b80148552063c37b}
+      \strng{authornamehash}{bce784a42aa3f035293ffd3ef779b54b}
+      \strng{authorfullhash}{6c84c5901c198333b80148552063c37b}
+      \strng{authorfullhashraw}{6c84c5901c198333b80148552063c37b}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{authortype}{regi}
+      \field{title}{Spider-Man: Into the Spider-Verse}
+      \field{year}{2018}
+      \field{dateera}{ce}
+    \endentry
+    \entry{poell2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5380f3dd75d761af773de8901daf191e}{%
+           family={Poell},
+           familyi={P\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42ea2a77b45e2c313e31949c6deb4f19}{%
+           family={Nieborg},
+           familyi={N\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e458b773698ce3d2d761484b3887ccb}{%
+           family={Dijck},
+           familyi={D\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod},
+           prefixun=0}}%
+      }
+      \strng{namehash}{53e09e2a61a9b8ed47e8d34ea351d621}
+      \strng{fullhash}{dda7f7296db44c598469483b643f70db}
+      \strng{fullhashraw}{dda7f7296db44c598469483b643f70db}
+      \strng{bibnamehash}{dda7f7296db44c598469483b643f70db}
+      \strng{authorbibnamehash}{dda7f7296db44c598469483b643f70db}
+      \strng{authornamehash}{53e09e2a61a9b8ed47e8d34ea351d621}
+      \strng{authorfullhash}{dda7f7296db44c598469483b643f70db}
+      \strng{authorfullhashraw}{dda7f7296db44c598469483b643f70db}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Internet Policy Review}
+      \field{number}{4}
+      \field{title}{Platformisation}
+      \field{volume}{8}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.14763/2019.4.1425
+      \endverb
+    \endentry
+    \entry{postmalone2018}{audio}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3217aff74ce1c8cde41c55b6e7708e1f}{%
+           family={{Post Malone}},
+           familyi={P\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=81f75d07465429beb3cbd9a86c382ae9}{%
+           family={{Swae Lee}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Republic Records}%
+      }
+      \strng{namehash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{fullhash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{fullhashraw}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{bibnamehash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{authorbibnamehash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{authornamehash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{authorfullhash}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \strng{authorfullhashraw}{ea2beb0c1e9ed4941baa0b20ce572dd6}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{På \mkbibemph{Spider-Man: Into the Spider-Verse (Soundtrack from \& Inspired by the Motion Picture)}}
+      \field{title}{Sunflower (Spider-Man: Into the Spider-Verse)}
+      \field{year}{2018}
+      \field{dateera}{ce}
+    \endentry
+    \entry{rogers2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a311981125b69f5a2434d34b4b6645db}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=049b469288aff37a8a51a45ae4b2aeeb}{%
+           family={Giorgi},
+           familyi={G\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{fullhash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{fullhashraw}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{bibnamehash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{authorbibnamehash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{authornamehash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{authorfullhash}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \strng{authorfullhashraw}{a34a68dbbd1d357b7e8b7b8a510b8725}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information, Communication \& Society}
+      \field{number}{1}
+      \field{title}{What is a meme, technically speaking?}
+      \field{volume}{27}
+      \field{year}{2023}
+      \field{pages}{73\bibrangedash 91}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1080/1369118X.2023.2174790
+      \endverb
+    \endentry
+    \entry{siles2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8d8497b248203932df6ca7164bc804f5}{%
+           family={Siles},
+           familyi={S\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=499af9da7850dcbcd6a659b92147b219}{%
+           family={Valerio-Alfaro},
+           familyi={V\bibinithyphendelim A\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=53bad88aae8857b0c2973c90dc3c0abd}{%
+           family={Meléndez-Moran},
+           familyi={M\bibinithyphendelim M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{88ffe7f3767b62a8fd0e6f47a431e04d}
+      \strng{fullhash}{19f4a50d813f87ba3893dc71e4364060}
+      \strng{fullhashraw}{19f4a50d813f87ba3893dc71e4364060}
+      \strng{bibnamehash}{19f4a50d813f87ba3893dc71e4364060}
+      \strng{authorbibnamehash}{19f4a50d813f87ba3893dc71e4364060}
+      \strng{authornamehash}{88ffe7f3767b62a8fd0e6f47a431e04d}
+      \strng{authorfullhash}{19f4a50d813f87ba3893dc71e4364060}
+      \strng{authorfullhashraw}{19f4a50d813f87ba3893dc71e4364060}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{New Media \& Society}
+      \field{number}{10}
+      \field{title}{Learning to like TikTok . . . and not: Algorithm awareness as process}
+      \field{volume}{26}
+      \field{year}{2022}
+      \field{pages}{5702\bibrangedash 5718}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1177/14614448221138973
+      \endverb
+    \endentry
+    \entry{sot2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2b0251f4decdc46e4d6d98b12eaa4371}{%
+           family={Şot},
+           familyi={Ş\bibinitperiod},
+           given={İ.},
+           giveni={İ\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{fullhash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{fullhashraw}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{bibnamehash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{authorbibnamehash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{authornamehash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{authorfullhash}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \strng{authorfullhashraw}{2b0251f4decdc46e4d6d98b12eaa4371}
+      \field{sortinit}{Ş}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Media, Culture \& Society}
+      \field{number}{8}
+      \field{title}{Fostering intimacy on TikTok: a platform that `listens' and `creates a safe space'}
+      \field{volume}{44}
+      \field{year}{2022}
+      \field{pages}{1490\bibrangedash 1507}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1177/01634437221104709
+      \endverb
+    \endentry
+    \entry{spielberg1993}{movie}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=61bc5eacaba9c504928d12bb93f70e4a}{%
+           family={Spielberg},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Universal Pictures; Amblin Entertainment}%
+      }
+      \strng{namehash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{fullhash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{fullhashraw}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{bibnamehash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{authorbibnamehash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{authornamehash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{authorfullhash}{61bc5eacaba9c504928d12bb93f70e4a}
+      \strng{authorfullhashraw}{61bc5eacaba9c504928d12bb93f70e4a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{authortype}{regi}
+      \field{title}{Jurassic Park}
+      \field{year}{1993}
+      \field{dateera}{ce}
+    \endentry
+    \entry{zulli2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=43339378e3c89f66de47709bb7322677}{%
+           family={Zulli},
+           familyi={Z\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=a53a5cc07658641535284fb2ab16b444}{%
+           family={Zulli},
+           familyi={Z\bibinitperiod},
+           given={D.\bibnamedelimi J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{fullhash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{fullhashraw}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{bibnamehash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{authorbibnamehash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{authornamehash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{authorfullhash}{e9feeb625e6c5b5378061cf72916acd0}
+      \strng{authorfullhashraw}{e9feeb625e6c5b5378061cf72916acd0}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{New Media \& Society}
+      \field{number}{8}
+      \field{title}{Extending the Internet meme: Conceptualizing technological mimesis and imitation publics on the TikTok platform}
+      \field{volume}{24}
+      \field{year}{2020}
+      \field{pages}{1872\bibrangedash 1890}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1177/1461444820983603
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

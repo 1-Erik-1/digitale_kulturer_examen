@@ -25,19 +25,25 @@ Built from the NTNU IMT LaTeX template (Jon Arnt Kårstad). Compile `main.tex` w
 | File | Contents |
 |---|---|
 | `main.tex` | Document skeleton. Imports `00_Title`, `00_TikTok_references` and `01_Text`, then prints the bibliography. |
-| `packages.sty` | All packages and settings: `babel` (norsk), biblatex, geometry (A4), fancyhdr, `\source{}` for figure sources. |
-| `references.bib` | BibTeX file for the syllabus and news sources. Holds the sources cited in sections 1–7: twelve syllabus sources (Feldkamp, Poell et al., Ask & Søraa (*Digitaliseringsboka*), Zulli & Zulli, Rogers & Giorgi, Bösch & Divon, Şot, Darvin, Maddox & Gill, Scharlach, Siles et al., Grandinetti) and nine news articles, each checked against the article on 27.11.2026. Klincewicz et al. is left out on purpose: "slopaganda" is about propaganda and does not fit T11's AI voice. |
-| `Sections/00_Title.tex` | Front page: NTNU logo, course, title (still the placeholder "Examen"), author, date. |
-| `Sections/00_TikTok_references.tex` | The data overview (*Oversikt over datagrunnlag*): the 20 TikToks and their links, plus video descriptions, screenshots and sound notes. **This is a working draft for writing the essay, not the final version.** Before hand-in it will be replaced by a data overview that meets the exam's criteria (collection, visibility check, exclusions with reasons, list of links, 1–2 pages). |
-| `Sections/01_Text.tex` | The essay text: headings for sections 1–7 and the AI reflection, with planning notes as `%` comments. Sections 1–7 have a first draft (27.11.2026, written with AI); the AI reflection is still notes only. |
-| `Sections/00_Notes.tex` | Not imported. The brief for the earlier *arbeidskrav* (NTNU's TikTok account, "TikTok-ifisering", 1,600–1,800 words). Background only: the home exam has different requirements (see below). |
-| `Images/` | `NTNU_logo.png` for the front page, plus TikTok screenshots from the arbeidskrav: `dayinalife1–2`, `intervju1–2`, `ntnuprosjekt1–2`. |
+| `packages.sty` | All packages and settings: `babel` (norsk), biblatex, geometry (A4), fancyhdr, `\source{}` for figure sources. Field formats for `@audio`/`@movie` print the song title in «» and the film title in italics, each followed by [Sang]/[Film], plus «(regi)» from `authortype` (this biblatex version has no `\titleaddonpunct`, so the label is part of the title format). |
+| `references.bib` | BibTeX file for the syllabus and news sources: twelve syllabus sources (Feldkamp, Poell et al., Ask & Søraa (*Digitaliseringsboka*), Zulli & Zulli, Rogers & Giorgi, Bösch & Divon, Şot, Darvin, Maddox & Gill, Scharlach, Siles et al., Grandinetti) and thirteen news articles. Nine were checked against the article on 27.11.2026. Four were added and checked on 29.11.2026: `espada2023` (TIME, CapCut and ByteDance), `noble2024` (Autosport, Liberty Media), `blackstock2022` (Jalopnik, F1 "in a decline") and `formula1_russell2021` (Russell replacing Bottas for 2022). A comment above each entry records what it supports. The 29.11.2026 draft cites eleven of the syllabus sources (all except Scharlach) and twelve of the news articles (all except `formula1_hamilton2024`). Ask & Søraa's initials come from Fagbokforlaget's product page: Kristine Ask and Roger Andre Søraa are authors, not editors. `darvin2022` and `maddox2023` use `eid` for their article numbers, so they don't print as "s.". "F1 ble etablert i 1950" is left uncited as common knowledge. The Ask & Søraa sentence is a paraphrase of module 1.3's summary of the book chapter; the student does not have the book. biblatex prints only the entries that are cited. Klincewicz et al. is left out on purpose: "slopaganda" is about propaganda and does not fit T11's AI voice. A «Musikk og film» section (added 29.11.2026, details checked by web search) holds the songs and films named in the analysis: `earthwindfire1978` («September»), `postmalone2018` («Sunflower»), `lewis2022` («How Do I Say Goodbye») as `@audio`, and `persichetti2018` (*Spider-Man: Into the Spider-Verse*), `spielberg1993` (*Jurassic Park*) as `@movie`. When the artist is named in the sentence, the song is cited with `\parencite*` (year only). The student chose to keep `authoryear-comp` rather than switch to APA. *Drive to Survive* is `gayrees2019` (`@video`, printed as [TV-serie], open date range 2019–). An «Andre kilder» section holds `novak2020`, the source Feldkamp cites for TikTok's "anti-social approach". It is copied from Feldkamp's reference list, including Feldkamp's access date (1.7.2020). The student has not read it and listed it at their own request. |
+| `Sections/00_Title.tex` | Front page: NTNU logo, faculty, course, title («Hvordan bruker Mercedes-AMG F1 TikTok for å skape nærhet og fellesskap rundt laget?»), candidate number (under the label «Forfatter»), date (`\today`). |
+| `Sections/00_TikTok_references.tex` | The data overview (*Oversikt over datagrunnlag*, about 2 pages): a short description of the dataset, «Utvalg og innsamling», «Vurdering og utelatte videoer», and a table of T1–T20 with date, short description, likes and link. Placed in the front matter (roman page numbers). This is the student's own draft. The earlier working version, with per-video descriptions, screenshots and the raw sound notes, has been replaced and was never committed to git. |
+| `Sections/01_Text.tex` | The essay: sections 1–7 (section 7 is «Oppsummering», label `sec:oppsummering`) and the AI reflection, all written out. There are no planning `%` comments any more. |
+| `Images/` | `NTNU_logo.png` for the front page, plus TikTok screenshots in `TikToks/<name>/<name>N.png`. These are not used in the text yet. Folder → video: `hammertime` T1, `goodbye_hamilton` T2, `kimi` T3, `kimi_crash` T4, `take_tiktok_serious` T5, `lego_car` T6, `angrytoto` T7, `laudadrive` T8, `totosusie_escooter` T9, `radiobutton` T10, `yasmarina` T11, `pingpong` T12, `water_balloon` T13, `spinning_cat_kimi` T14, `dinosaur_george` T15, `cooold_transition` T16, `admin_toto` T17, `spider_kimi` T18, `kimis_towel` T19, `toto_goodbye_hamilton` T20. |
 
-When writing the essay: put syllabus sources in `references.bib` and cite with `\textcite`/`\parencite`. Screenshots go in `Images/` with lower-case, underscored names.
+When writing the essay: put syllabus sources in `references.bib` and cite with `\textcite`/`\parencite`/`\autocite`. Screenshots go in `Images/TikToks/<name>/` with lower-case, underscored names.
 
-**Drafts vs. final version:** the essay text in this folder is the student's initial AI-written draft. The student writes the final version in their own words in Overleaf, together with the updated data overview (TikTok reference page). This local project is for drafting, planning and checking sources, not the version that is handed in. The AI reflection must describe this way of working.
+**Drafts vs. final version:** the student writes the essay in their own words in Overleaf, which is the master copy. A first draft of sections 1–7 was written with AI on 27.11.2026 and used as a starting point. It was never committed and has been replaced. Commit `6c4076b` (29.11.2026) imported the student's own-words first draft from Overleaf, including the data overview, so this folder is a copy of Overleaf at that date. The AI reflection must describe this way of working, including the AI-written first draft that the student then rewrote. On 29.11.2026, at the student's request, AI also:
+- checked sources and fixed factual errors in the local copy;
+- added the ethics sentences to the data overview;
+- did a proofreading pass on the data overview, sections 1–7 and the AI reflection (spelling, grammar, compounds, «» quote marks, surnames instead of first names, consistent terms). The content, citations and T-numbers were left unchanged.
 
-**Building:** an editor auto-build (latexmk) may start when `.tex` files are saved. If a manual build fails with "File ended while scanning use of \@writefile", another build is running at the same time: wait for it to finish and rebuild. Don't check builds with `-outdir`, because TeX then reads `main.bbl` from this folder first and shows stale citations.
+**Building:** an editor auto-build (latexmk) may start when `.tex` files are saved. If a manual build fails with "File ended while scanning use of \@writefile", another build is running at the same time: wait for it to finish and rebuild. Don't check builds with `-outdir`, because TeX then reads `main.bbl` from this folder first and shows stale citations. To check a build without writing to this folder, copy the folder to the scratchpad and build the copy there.
+
+**Word count:** `texcount main.tex` does not follow `\import`, so it counts almost nothing. Run it on the section file instead: `texcount -sub=section -utf8 Sections/01_Text.tex`. texcount leaves out in-text citations, so the rendered PDF has roughly 100 more words.
+
+**Line spacing:** `packages.sty` loads `setspace`, and `main.tex` switches on `\onehalfspacing` after `\mainmatter` (since 29.11.2026). This gives 16.5pt baselines for the essay, the AI reflection and the reference list. The front page, table of contents and data overview come before `\mainmatter` and stay single-spaced, which keeps the overview within 2 pages. Don't go back to `\linespread{1.5}` without `\selectfont`: it never takes effect for the body text.
 
 ## Conventions
 
@@ -45,7 +51,7 @@ When writing the essay: put syllabus sources in `references.bib` and cite with `
   - Modules: `<modul>_<del>_<tittel>`, e.g. `2_3_algoritmer.h5p`.
   - Papers: `<short_title>_<author>_<year>.pdf`. Short title = part before the colon. 1–2 authors by surname (`rogers_giorgi`), 3+ as `<first>_et_al`.
 - When a paper is added to `research_papers/`, also add it to `pensum/forskningsartikler.md` under the right module, with a `📄 PDF:` link.
-- References are copied from the course material as written; do not fill in missing journal details from memory.
+- References are copied from the course material as written; do not fill in missing journal details from memory. Missing details may be added from a checked source (the PDF or the publisher's page), with a `.bib` comment saying where they came from.
 
 ## Known gaps in the material
 
@@ -98,15 +104,17 @@ The section order is set by the exam text; word budgets and source suggestions a
 
 ## Chosen topic: RQ3 – Memes, sound and the fan community on @mercedesamgf1
 
-**Dataset:** the 20 most popular TikToks on @mercedesamgf1 (organisation account, ~10 million followers), taken from the profile's «Populære» tab on 26.11.2026. Listed as T1–T20 with date, short description, likes and link in `Sections/00_TikTok_references.tex`; the analysis refers to videos by these numbers. The same file has a description of each video and its sound (draft only, with screenshots; the student's raw sound notes are kept there as `%` comments). 13 videos are from the Hamilton years (to 2024), 7 from 2025–2026 (Russell and Antonelli).
+**Dataset:** the 20 most popular TikToks on @mercedesamgf1 (organisation account, ~10 million followers), taken from the profile's «Populære» tab on 26.11.2026. The claim that «Populære» does not sort by views is based on the student's own observation, and the essay says so. The student went through the first 100 videos in «Populære» by hand and picked the 20 with the most views. No videos were excluded. Listed as T1–T20 with date, short description, likes and link in `Sections/00_TikTok_references.tex`; the analysis refers to videos by these numbers. The per-video descriptions and the student's raw sound notes are no longer in the project; the summary below is the only record of them. 13 videos are from the Hamilton years (to 2024), 7 from 2025–2026 (Russell and Antonelli).
 
 **What the data shows** (from screenshots and sound notes, 27.11.2026)
-- **People:** Hamilton is in only 3 videos (T1, T2, T20, plus a photo in T8). Antonelli is in 7 (T3, T4, T6, T14, T15, T18, T19), Russell in 6 (T4, T6, T12, T13, T15, T19), Toto Wolff in 6 (T5, T7, T8, T9, T17, T20). Several have no driver at all (T10, T11, T16).
+- **People:** Hamilton is in only 3 videos (T1, T2, T20, plus a photo in T8). Antonelli is in 7 (T3, T4, T6, T14, T15, T18, T19), Russell in 6 (T4, T6, T12, T13, T15, T19; in T13 only as a still photo edited in; in T12 the producer films but does not speak), Toto Wolff in 6 (T5, T7, T8, T9, T17, T20). Several have no driver at all (T10, T11, T16), so drivers or Wolff are in 17 of the 20 (confirmed by the student).
 - **Sound:** no real team radio anywhere. T10 is the only radio reference, and it swaps the radio for a meme sound.
   - Borrowed meme or trend sounds from other users: T3, T5, T7, T10, T12, T16, T17, T18, T20.
-  - Licensed or well-known music: T2, T6, T9 (as a bass-boosted edit), T11 (as an edit), T15 (*Jurassic Park*).
+  - Licensed or well-known music: T2, T6, T9 (a bass-boosted edit of «September» by Earth, Wind & Fire), T11 (a remix of Coldplay's «Hymn for the Weekend», uploaded to TikTok by the account JSMN), T15 (*Jurassic Park*).
+  - T13: a song the student could not identify.
   - Original sound with dialogue from the team's own footage: T1, T4, T6, T15, T19, plus Wolff's speech in T8.
   - TikTok's own features: an effect game (T14) and an AI voice (T11).
+- **CapCut:** four of the videos have «CapCut - Editing made easy» in the caption. Which four is not recorded here.
 - **F1 knowledge:** most videos work without it (cats, Spider-Man, «let him cook», POV jokes, slow motion). The ones that need it are farewells, a memorial and moments from the 2021 title fight.
 - **Self-irony:** crashes and blunders (T4, T6, T12) and jokes about not taking TikTok seriously (T5, T17).
 - **The social media team as a voice:** "we/our" in the on-screen text (T5, T6, T10), a TikTok producer asking the questions (T15, T19), the «POV: social media admin» joke (T17).
@@ -120,8 +128,8 @@ The section order is set by the exam text; word budgets and source suggestions a
 | B. Førerne som karakterer | T1, T4, T6, T14, T15, T19 | Mostly 2025–2026 (T1 from 2022) | Original sound: dialogue, laughter, ambient sound | Backstage sketches: blunders, teammate banter (young Antonelli vs "old" Russell), a visible TikTok producer. |
 | C. Felles minner og avskjeder | T2, T7, T8, T11, T20 | 2021–2024 | Sentimental music, a speech, a remix of a known moment | Need F1 knowledge: Hamilton's farewell (T2, T20), Niki Lauda (T8), the 2021 title fight between Hamilton and Verstappen (confirmed: T7 was posted the day after the Saudi Arabian GP, T11 two days before the Abu Dhabi final). |
 
-**Research question**
-> Hvordan bruker Mercedes-AMG F1 memer, lyd og fanreferanser for å skape fellesskap og nærhet rundt laget, og hvilken rolle spiller TikToks lyd- og anbefalingsfunksjoner i dette?
+**Research question** (as worded in the 29.11.2026 draft; the essay title is shorter: «Hvordan bruker Mercedes-AMG F1 TikTok for å skape nærhet og fellesskap rundt laget?»)
+> Hvordan bruker Mercedes-AMG F1 memer, lyd, humor og fanreferanser for å skape fellesskap og nærhet rundt laget, og hvilken rolle spiller TikToks lyd- og anbefalingsfunksjoner i dette?
 
 **Sub-questions**
 1. Hvilke lyder bruker laget, og hva betyr det at de fleste er lånt fra andre brukere og trender?
@@ -129,15 +137,16 @@ The section order is set by the exam text; word budgets and source suggestions a
 3. Hvilke videoer krever F1-kunnskap, og hvem inkluderes og ekskluderes av dem?
 
 **Data notes**
-- Still to collect:
+- Still to collect (none of these is in the 29.11.2026 draft):
   - The number of videos using each sound, read from its sound page, with the date the numbers were read. For borrowed sounds this shows how large the imitation public is. For the original sounds (T1, T4, T15, T19) it shows whether fans reuse them.
   - Captions and hashtags for all 20 videos. These are needed for the "we" voice and any "family"-type metaphors.
   - Patterns in the comments.
-- Excluded: Hamilton's activism or experiences of racism, children in the foreground, injuries or health, drivers or juniors under 18 when the video was posted. Record each exclusion with its reason in the data overview; do not link to excluded videos. Antonelli was 18 in T6 (May 2025) and older in the rest, so state this in the data overview.
-- Sound creators: several borrowed sounds come from private users' "original sound". Do not name these accounts in the essay; write "en originallyd fra en annen bruker". Name professional artists only (Dean Lewis, Earth, Wind & Fire, JSMN).
+- Exclusion rules: Hamilton's activism or experiences of racism, children in the foreground, injuries or health, drivers or juniors under 18 when the video was posted. If a video is ever excluded, record it with its reason in the data overview, without a link. No video was excluded (student, 29.11.2026).
+- Since 29.11.2026 the data overview has a visibility sentence and a «Sårbare grupper og sensitive opplysninger» section. That section covers Antonelli's age (18 from August 2024; first video T6, May 2025), other vulnerable groups, sensitive information (Hamilton deliberately not named), T8/Lauda and the T15 birth year. The overview is still 2 pages.
+- Sound creators: several borrowed sounds come from private users' "original sound". Do not name these accounts in the essay; write "en originallyd fra en annen bruker". Name professional artists only (Dean Lewis, Earth, Wind & Fire, Coldplay, Post Malone and Swae Lee). JSMN is only the account that uploaded T11's Coldplay remix, so credit Coldplay.
 - Comments are extra material: summarise patterns, never quote anything that identifies a user.
 
-**Section plan**
+**Section plan** (headings in the 29.11.2026 draft: 3 «Lånte lyder og trendformater», 4 «Førerne som karakterer», 5 «Felles minner og avskjeder», 6.1 «Likheter og forskjeller på tvers av undertemaene», 6.2 «Teknologiens rolle», 7 «Oppsummering»)
 
 | Section | Words | Content | Sources |
 |---|---|---|---|
@@ -147,13 +156,14 @@ The section order is set by the exam text; word budgets and source suggestions a
 | 4. Undertema 2: Førerne som karakterer (group B, plus Wolff in T5, T17) | ~650 | Closeness through backstage footage, blunders and banter, with original sound and dialogue instead of music. The TikTok producer is visible. The drivers perform identities (the young one, the "old" one). | **Şot** (intimacy), **Darvin**, Syvertsen & Enli (authenticity, optional) |
 | 5. Undertema 3: Felles minner (group C) | ~650 | Sentimental register: farewells and a memorial carried by music. These are the only videos that need F1 knowledge (Hamilton's 12 years, Lauda, 2021), so they speak to the core fans. Contrast with the low threshold in A and B. | **Maddox & Gill**, Zulli & Zulli; Wyatt only if captions or comments use metaphors like "family" |
 | 6a. Drøfting: på tvers | ~300 | Two audiences: general meme-TikTok (A, B) and F1-TikTok (C), as "sides" (Maddox & Gill). The change over time from meme edits to driver personalities. A community produced top-down by a brand, compared with bottom-up BookTok. Darvin's users resist the memetic logic; Mercedes uses it. | Maddox & Gill, Darvin, Zulli & Zulli, Scharlach (depoliticisation; note that political content was also excluded by the data rules) |
-| 6b. Drøfting: teknologiens rolle | ~300 | The sound page and "use this sound" and the For You page set the terms. The team's algorithm awareness is spelled out in the videos (T5 «take TikTok more seriously», T17). Built-in effects and AI (T14 effect game, T11 AI voice). The community is a commercial asset that depends on TikTok. | **Siles et al.**, **Grandinetti**, **Poell et al.**, Klincewicz et al. (only briefly, for the AI voice) |
+| 6b. Drøfting: teknologiens rolle | ~300 | The sound page and "use this sound" and the For You page set the terms. The team's algorithm awareness is spelled out in the videos (T5 «take TikTok more seriously», T17). Built-in effects and AI (T14 effect game, T11 AI voice). The community is a commercial asset that depends on TikTok. | **Siles et al.**, **Grandinetti**, **Poell et al.** |
 | 7. Oppsummering | ~200 | | |
 
 **Sources:** 10–12 from `research_papers/` plus *Digitaliseringsboka*. Main sources: Bösch & Divon, Zulli & Zulli, Şot, Maddox & Gill. Each sub-theme rests on 2–3 sources; the rest come in briefly in the discussion.
 
 **Risks and plan B**
 - The team's original sounds are probably not reused by others. That supports sub-theme 1 (the team borrows rather than makes templates), so state it as a finding.
-- Group C has only 5 videos. If it is too thin for 650 words, widen it to "fanreferanser" and add the F1-specific elements in T10 (team radio) and T16 (pit stop).
-- T7 and T11 are confirmed as part of the 2021 title fight between Hamilton and Verstappen. The essay still needs a news source for the background (the title fight and the Abu Dhabi final), as with every news claim.
+- T7 and T11 are confirmed as part of the 2021 title fight between Hamilton and Verstappen. T7 was posted on 06.12.2021, before the Abu Dhabi final, so the essay ties it to the Saudi Arabian GP (05.12.2021). The two F1 race reports were re-read on 29.11.2026:
+  - `formula1_saudi2021` supports the two red flags, Verstappen going off track and keeping the lead, the restart order Ocon–Hamilton–Verstappen after bargaining with Masi, Verstappen slowing so that Hamilton clipped his rear, a five-second penalty, "controversial", and level points (369.5). It does **not** mention the post-race ten-second penalty.
+  - `formula1_abudhabi2021` supports Verstappen winning the race and the title after a late Safety Car, with lapped cars "allowed to clear out of the way". It does **not** describe a race-director decision or any controversy about it, so a claim about Masi's decision needs another source.
 - A team account shows how the team addresses fans, not how fans build the community themselves; use the comments and say so in the discussion.
